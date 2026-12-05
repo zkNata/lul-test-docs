@@ -1,5 +1,8 @@
 {
   "name": "Lul Test Docs",
+  "colors": {
+    "primary": "#007AFF"
+  },
   "navigation": {
     "groups": [
       {
