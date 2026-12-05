@@ -1,0 +1,11 @@
+{
+  "name": "Lul Test Docs",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Test",
+        "pages": ["xss-probe"]
+      }
+    ]
+  }
+}
